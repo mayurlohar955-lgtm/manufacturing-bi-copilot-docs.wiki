@@ -95,7 +95,7 @@ Explore the Manufacturing BI Copilot interface.
 
 Visualize manufacturing data and explore operational performance.
 
-![Manufacturing BI Copilot Dashboard](images/dashboard.png)
+![Manufacturing BI Copilot Dashboard](images/dashboard-view.png)
 
 ### Inventory
 
