@@ -2,267 +2,225 @@
 
 ### AI-Powered Manufacturing Analytics and Decision Support
 
-Manufacturing BI Copilot helps manufacturing teams analyze production
-data, identify anomalies, forecast production, predict potential machine
-failures, and investigate manufacturing problems.
-
-The platform brings manufacturing analytics and AI-powered insights
-together to help teams better understand their operations and make
-data-informed decisions.
-
----
-
-## Table of Contents
-
-- [Overview](#overview)
-- [Key Features](#key-features)
-- [Screenshots](#screenshots)
-- [Documentation](#documentation)
-- [Manufacturing Problems We Address](#manufacturing-problems-we-address)
-- [How It Works](#how-it-works)
-- [Getting Started](#getting-started)
-- [Who Is It For?](#who-is-it-for)
-- [Product Demo](#product-demo)
-- [Security and Data Handling](#security-and-data-handling)
-- [Contact](#contact)
-
----
-
-## Overview
-
 Manufacturing BI Copilot is an AI-powered platform designed to help
-manufacturing teams turn operational data into actionable insights.
+manufacturing teams analyze operational data, understand production
+performance, identify anomalies, forecast production, and investigate
+manufacturing problems.
 
-It brings together data visualization, AI-assisted analysis,
-anomaly detection, forecasting, and problem-solving capabilities.
+The platform combines dashboards, data analysis, AI-assisted insights,
+forecasting, and problem analysis to help manufacturing professionals
+make more informed, data-driven decisions.
 
-The platform supports manufacturing teams in understanding production
-performance, investigating operational issues, and making better
-data-driven decisions.
+**Explore the platform:** https://manufacturing.bhavu.co/
+
+---
+
+## What Is Manufacturing BI Copilot?
+
+Manufacturing operations generate data from production activities,
+inventory records, orders, machine operations, and other business
+processes.
+
+Understanding this information can be challenging when teams need
+to investigate problems, analyze trends, and make operational decisions.
+
+Manufacturing BI Copilot provides tools to explore manufacturing data,
+ask questions, identify unusual patterns, analyze trends, and investigate
+potential causes of operational problems.
+
+The goal is to make manufacturing data more useful for the people
+responsible for production and operational performance.
+
+---
 
 ## Key Features
 
-### 1. Manufacturing Dashboards and Charts
+### 1. Dashboards and Charts
 
-Visualize manufacturing data through dashboards and charts to
-understand production performance and operational trends.
+Explore manufacturing data through dashboards and visualizations.
+
+Dashboards help users review available information, understand trends,
+and monitor relevant operational metrics.
+
+**Learn more:** [Dashboard and Charts](Dashboard-and-Charts)
 
 ### 2. Excel and CSV Data Analysis
 
-Upload supported Excel and CSV files to analyze manufacturing data
-and explore useful information from operational records.
+Upload supported Excel and CSV files to analyze manufacturing data.
 
-### 3. AI-Powered Questions and Answers
+This capability helps users explore information stored in spreadsheets
+and use available data for further analysis.
 
-Ask questions about available manufacturing data and use AI-assisted
-analysis to understand important patterns and operational information.
+**Learn more:** [Data Upload and Analysis](Data-Upload-and-Analysis)
+
+### 3. AI Questions and Answers
+
+Ask questions about available manufacturing data and receive
+AI-assisted answers.
+
+This provides another way to explore information without relying
+exclusively on manually reviewing tables and reports.
+
+**Learn more:** [AI Questions and Answers](AI-Questions-and-Answers)
 
 ### 4. Automatic Insights and Anomaly Detection
 
-Identify unusual patterns and potential anomalies in manufacturing
-data to help investigate issues that may require attention.
+Analyze manufacturing data to identify unusual patterns and potential
+anomalies that may require further investigation.
+
+These insights can help users focus on unexpected changes in their
+available operational data.
+
+**Learn more:** [Automatic Insights and Anomaly Detection](Automatic-Insights-and-Anomaly-Detection)
 
 ### 5. Production Forecasting and Machine Failure Prediction
 
-Use forecasting and prediction capabilities to analyze production
-trends and identify potential machine failure risks.
+Use the platform's forecasting and prediction capabilities to analyze
+production trends and investigate potential machine failure risks.
 
-Predictions should be evaluated against actual operational outcomes.
+Prediction results should be evaluated against actual operational
+outcomes before being used for critical decisions.
+
+**Learn more:** [Production Forecasting and Machine Failure Prediction](Production-Forecasting-and-Machine-Failure-Prediction)
 
 ### 6. ERP and SQL Database Integration
 
-Connect with supported ERP systems and SQL databases to work with
-manufacturing data from relevant business systems.
+Work with manufacturing data through supported ERP and SQL database
+integrations.
 
-Refer to the technical documentation for supported integrations
-and configuration requirements.
+Available integrations and configuration requirements depend on
+the systems supported by the product.
+
+**Learn more:** [ERP and SQL Integration](ERP-and-SQL-Integration)
 
 ### 7. Problem Analysis and Recommended Solutions
 
-Analyze manufacturing problems and generate AI-assisted explanations
-and recommended actions to support investigation and decision-making.
+Use AI-assisted analysis to investigate manufacturing problems and
+explore possible causes and recommended actions.
 
-Recommendations should be reviewed by qualified personnel before
-being applied to real manufacturing operations.
+Recommendations should be reviewed in the context of actual production
+conditions before implementation.
 
----
-
-## Screenshots
-
-Explore the Manufacturing BI Copilot interface.
-
-### Dashboard
-
-Visualize manufacturing data and explore operational performance.
-
-![Manufacturing BI Copilot Dashboard](images/dashboard-view.png)
-
-### Inventory
-
-Explore inventory-related information and records.
-
-![Manufacturing BI Copilot Inventory](images/inventory.png)
-
-### AI Assistant
-
-Ask questions about available manufacturing data.
-
-![Manufacturing BI Copilot AI Assistant](images/ask-ai.png)
-
-### Alerts
-
-Review alerts and investigate potential issues.
-
-![Manufacturing BI Copilot Alerts](images/alerts.png)
-
-More screenshots and feature explanations are available in the
-documentation.
+**Learn more:** [Problem Analysis and Recommended Solutions](Problem-Analysis-and-Recommended-Solutions)
 
 ---
 
-## Documentation
+## Manufacturing Problems This Platform Can Help Investigate
 
-Explore the documentation to learn how to use the platform.
+Manufacturing BI Copilot provides capabilities relevant to several
+common operational challenges.
 
-| Documentation | Description |
-|---|---|
-| User Guide | Learn how to navigate and use the platform. |
-| Dashboard Guide | Understand dashboards, charts, and visualizations. |
-| Data Upload Guide | Learn how to upload supported Excel and CSV files. |
-| AI Assistant Guide | Learn how to ask questions about manufacturing data. |
-| Automatic Insights Guide | Understand anomaly detection and automatic insights. |
-| Forecasting Guide | Learn about production forecasting and machine failure prediction. |
-| ERP and SQL Integration Guide | Explore supported data integrations. |
-| Problem Analysis Guide | Learn about AI-assisted problem analysis and recommendations. |
-| Troubleshooting | Find solutions to common issues. |
-| FAQ | Find answers to frequently asked questions. |
+### Production Performance
 
-**Full Documentation:** [Open the Documentation](./docs/README.md)
+Analyze available production data to understand performance and trends.
 
-Update this link to match the actual location of your documentation files.
+### Unusual Production Patterns
 
----
+Investigate anomalies and unexpected changes in operational data.
 
-## Manufacturing Problems We Address
+### Machine Reliability
 
-Manufacturing teams often need to understand operational data,
-investigate production issues, and identify areas for improvement.
+Analyze available data to investigate potential machine failure risks
+and maintenance-related concerns.
 
-Manufacturing BI Copilot provides capabilities that support:
+### Production Planning
 
-- Understanding production performance.
-- Exploring manufacturing data.
-- Identifying unusual data patterns.
-- Forecasting production trends.
-- Investigating potential machine failure risks.
-- Analyzing inventory-related information.
-- Investigating manufacturing problems.
-- Exploring possible corrective actions.
+Explore production trends and forecasting results to support planning.
 
-The usefulness of each capability depends on the available data,
-data quality, configuration, and operational context.
+### Manufacturing Data Analysis
+
+Use dashboards, spreadsheets, database integrations, and AI-assisted
+analysis to explore available operational information.
+
+### Problem Investigation
+
+Use data and AI-assisted recommendations to investigate possible
+causes of manufacturing problems.
+
+The usefulness of these capabilities depends on data quality,
+configuration, and the specific manufacturing environment.
 
 ---
 
-## How It Works
+## Who Can Use Manufacturing BI Copilot?
 
-A typical workflow may involve:
+The platform is intended for professionals involved in manufacturing
+operations, data analysis, and operational decision-making.
 
-1. **Access Data:** Upload supported files or connect an available
-   data source.
-2. **Explore Information:** Review dashboards, charts, and operational
-   records.
-3. **Ask Questions:** Use the AI assistant to investigate the available
-   manufacturing data.
-4. **Identify Patterns:** Explore automatic insights and potential
-   anomalies.
-5. **Analyze Trends:** Use available forecasting and prediction
-   capabilities.
-6. **Investigate Problems:** Review AI-assisted analysis and
-   recommended actions.
-7. **Make Decisions:** Evaluate the results and decide on appropriate
-   operational actions.
+Potential users include:
 
-Actual workflows depend on the features and data sources available
-in your deployment.
+- Manufacturing business owners
+- Plant and factory managers
+- Production managers
+- Operations teams
+- Industrial engineers
+- Manufacturing analysts
+- Maintenance and reliability teams
 
 ---
 
 ## Getting Started
 
-To get started:
+To explore Manufacturing BI Copilot:
 
-1. Open the available Manufacturing BI Copilot application.
-2. Follow the applicable access or sign-in instructions.
-3. Navigate to the relevant section.
+1. Visit the live application.
+2. Follow the available access or sign-in instructions.
+3. Navigate to the relevant product section.
 4. Upload supported data or access an available connected data source.
-5. Explore the available analytics and AI capabilities.
+5. Explore dashboards, AI-assisted analysis, and other available features.
+6. Review the documentation for detailed instructions.
 
-For detailed instructions, consult the User Guide.
+**Live Application:** https://manufacturing.bhavu.co/
 
----
-
-## Who Is It For?
-
-Manufacturing BI Copilot is intended for people involved in
-manufacturing operations and data analysis, including:
-
-- Manufacturing business owners.
-- Plant and factory managers.
-- Production managers.
-- Operations teams.
-- Manufacturing analysts.
-- Industrial engineers.
-- Maintenance and reliability teams.
+For access assistance or a product demonstration, use the contact
+options provided on the product website.
 
 ---
 
-## Product Demo
+## Documentation
 
-Want to explore Manufacturing BI Copilot?
+Use the following guides to learn more about the platform.
 
-- **Live Application:** [Add your application URL]
-- **Request a Demo:** [Add your demo booking or contact link]
-- **Product Website:** [Add your official website URL]
-
-Replace these placeholders with working links before publishing.
-
----
-
-## Security and Data Handling
-
-Data security and privacy are important when working with
-manufacturing information.
-
-Before using the platform with production or confidential business
-data, review the applicable security documentation, data-handling
-practices, access controls, and deployment requirements.
-
-For details, refer to the verified security documentation.
+- [Getting Started](Getting-Started)
+- [Dashboard and Charts](Dashboard-and-Charts)
+- [Data Upload and Analysis](Data-Upload-and-Analysis)
+- [AI Questions and Answers](AI-Questions-and-Answers)
+- [Automatic Insights and Anomaly Detection](Automatic-Insights-and-Anomaly-Detection)
+- [Production Forecasting and Machine Failure Prediction](Production-Forecasting-and-Machine-Failure-Prediction)
+- [ERP and SQL Integration](ERP-and-SQL-Integration)
+- [Problem Analysis and Recommended Solutions](Problem-Analysis-and-Recommended-Solutions)
+- [Security and Data Handling](Security-and-Data-Handling)
+- [Frequently Asked Questions](FAQ)
 
 ---
 
-## Contact
+## Product Access and Demonstrations
 
-For product inquiries, feedback, or demonstration requests:
+Interested in exploring Manufacturing BI Copilot?
 
-- **Email:** [Add your business email]
-- **Website:** [Add your official website]
-- **GitHub Issues:** Use this repository's issue tracker for
-  appropriate documentation feedback.
+Visit the application to learn more about the available capabilities.
 
-Do not submit confidential manufacturing data, credentials,
-or sensitive customer information through public issues.
+For product inquiries or a demonstration, contact the product team
+through the official website.
+
+**Website:** https://manufacturing.bhavu.co/
 
 ---
 
-## About This Repository
+## About This Documentation
 
-This repository contains public documentation and user guides for
-Manufacturing BI Copilot.
+This Wiki provides information about Manufacturing BI Copilot,
+including its features, workflows, and practical applications
+in manufacturing analytics.
 
-The documentation is intended to help users understand the platform,
-explore its capabilities, and learn how to use its features.
+The documentation is intended to help users understand the platform
+and explore its capabilities.
 
-For documentation corrections or suggestions, follow the repository's
-contribution guidelines.
+Documentation is updated as the product and its capabilities evolve.
+
+---
+
+**Note:** Forecasts, anomaly detection results, and AI-generated
+recommendations depend on the available data and system configuration.
+They should be evaluated in the context of actual manufacturing
+operations before being used for important decisions.
